@@ -1,0 +1,23 @@
+{
+    "format":  1,
+    "issue":  1,
+    "time":  "2026-12-19T13:24:07.1706261Z",
+    "mods":  [
+                 {
+                     "id":  "alextest.hello",
+                     "name":  "Приветствие в ангаре",
+                     "about":  "Показывает одно сообщение после входа в игру",
+                     "by":  "Alex",
+                     "cat":  "garage",
+                     "version":  "1.0.0",
+                     "file":  "alextest.hello_1.0.0.wotmod",
+                     "sha256":  "1750BC6D5CED4516FB42A6ED435FFBE946891A0182AE6682E944E1E71B4E1A67",
+                     "size":  1776,
+                     "games":  [
+                                   "2.4.2.2"
+                               ],
+                     "shot":  "alextest.hello-5fa9a153.jpg",
+                     "shotSha":  "5FA9A153AB7C3B53671451041AF8E5CF5A78C0663365879CA0E0CD560129A7B3"
+                 }
+             ]
+}
